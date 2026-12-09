@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91主题之家_网页模板下载_网站主题资源站</title>
+<meta name="description" content="91主题之家专注网页模板与网站主题资源，提供企业官网、个人博客、电商与移动端主题下载，附安装教程与设计解析，帮站长快速搭建高质感网站。">
+<meta name="keywords" content="91主题之家,网页模板下载,网站主题资源">
+<meta name="author" content="91主题之家">
+<meta name="theme-color" content="#1d4ed8">
+<meta property="og:title" content="91主题之家_网页模板下载_网站主题资源站">
+<meta property="og:description" content="91主题之家专注网页模板与网站主题资源，提供企业官网、个人博客、电商与移动端主题下载，附安装教程与设计解析。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-dark:#173ea8;
+  --brand-soft:#e8eefc;
+  --accent:#f97316;
+  --accent-soft:#fff2e6;
+  --ink:#16213c;
+  --ink-2:#3d4a66;
+  --muted:#6b7691;
+  --line:#dde3f0;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,78,216,.08);
+  --shadow-hover:0 18px 42px rgba(29,78,216,.18);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;transition:color .2s;}
+a:hover{color:var(--brand-dark);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink);}
+h1{font-size:clamp(1.7rem,3.6vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.08rem,1.8vw,1.28rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.container{width:min(100% - 2.5rem,var(--max));margin-inline:auto;}
+.section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand);
+  background:var(--brand-soft);padding:.28em .9em;border-radius:999px;font-weight:600;margin-bottom:.8rem;
+}
+.section-head p{color:var(--muted);margin:0;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200;border-radius:0 0 8px 0;}
+.skip-link:focus{left:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+
+/* 顶部栏 */
+.topbar{background:linear-gradient(90deg,var(--brand-dark),var(--brand) 60%,#2f6ae0);color:#eaf0ff;font-size:.82rem;}
+.topbar .container{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;justify-content:space-between;padding-block:.5rem;}
+.topbar a{color:#fff;}
+.topbar a:hover{color:#ffd9b3;}
+
+/* 导航 */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.75rem;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--ink);letter-spacing:.5px;}
+.logo:hover{color:var(--brand);}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,var(--brand),#4f83f0);font-size:.95rem;font-weight:800;box-shadow:0 6px 14px rgba(29,78,216,.32);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.nav-menu{display:flex;align-items:center;gap:.3rem;list-style:none;margin:0;padding:0;}
+.nav-menu a{display:block;padding:.5rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:500;}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:10px;font-weight:600;font-size:.92rem;white-space:nowrap;
+}
+.nav-cta:hover{background:var(--brand-dark);color:#fff;}
+@media (max-width:900px){
+  .nav-toggle{display:block;}
+  .nav-menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.25rem 1rem;
+    box-shadow:0 18px 30px rgba(22,33,60,.08);
+    display:none;
+  }
+  .nav-menu.open{display:flex;}
+  .nav-menu a{padding:.7rem .8rem;}
+  .nav-cta{display:none;}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1200px 500px at 85% -10%,#4f83f0 0%,transparent 60%),
+             linear-gradient(140deg,#132a6b 0%,#1d4ed8 55%,#2f6ae0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 40%;height:420px;
+  background:radial-gradient(circle,rgba(249,115,22,.35),transparent 65%);pointer-events:none;
+}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;padding-block:clamp(2.6rem,6vw,4.8rem);}
+.hero h1{color:#fff;}
+.hero .lead{color:#d7e2ff;font-size:clamp(1rem,1.5vw,1.12rem);max-width:34em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.3rem .85rem;border-radius:999px;font-size:.83rem;color:#eef3ff;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.5rem;border-radius:11px;font-weight:600;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(249,115,22,.35);}
+.btn-primary:hover{background:#ea6a0c;color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.75rem .9rem;}
+.hero-stats b{display:block;font-size:1.35rem;line-height:1.2;}
+.hero-stats span{font-size:.78rem;color:#cfdcff;}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:18px;box-shadow:0 26px 60px rgba(8,20,58,.45);border:1px solid rgba(255,255,255,.22);}
+.hero-badge{
+  position:absolute;bottom:-18px;left:-8px;background:#fff;color:var(--ink);border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow-hover);font-size:.84rem;display:flex;gap:.6rem;align-items:center;
+}
+.hero-badge b{color:var(--brand);font-size:1.05rem;}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .hero-badge{left:auto;right:8px;bottom:-16px;}
+}
+@media (max-width:520px){
+  .hero-stats{grid-template-columns:1fr 1fr;}
+}
+
+/* 通用标签、卡片 */
+.grid{display:grid;gap:1.4rem;}
+.cols-3{grid-template-columns:repeat(3,1fr);}
+.cols-4{grid-template-columns:repeat(4,1fr);}
+.cols-2{grid-template-columns:repeat(2,1fr);}
+@media (max-width:1024px){.cols-4{grid-template-columns:repeat(2,1fr);}.cols-3{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:700px){.cols-3,.cols-4,.cols-2{grid-template-columns:1fr;}}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;}
+.card-hover:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c3d3f5;}
+.card-body{padding:1.3rem 1.35rem 1.45rem;}
+.card h3{margin-bottom:.5rem;}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0;}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem .9rem;font-size:.8rem;color:var(--muted);margin-bottom:.6rem;}
+.chip{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:.16em .75em;font-size:.76rem;font-weight:600;}
+.chip.accent{background:var(--accent-soft);color:#b45309;}
+.thumb{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--radius) var(--radius) 0 0;}
+
+/* 筛选栏 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.8rem;}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1.05rem;font-size:.86rem;
+  color:var(--ink-2);cursor:pointer;transition:.18s;font-weight:500;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(29,78,216,.24);}
+.search-box{margin-left:auto;display:flex;gap:.4rem;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.48rem .85rem;font-size:.88rem;width:min(220px,50vw);
+  color:var(--ink);background:#fff;font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.search-hint{font-size:.84rem;color:var(--muted);}
+@media (max-width:640px){.search-box{margin-left:0;width:100%;}.search-box input{width:100%;}}
+
+/* 列表/文章 */
+.article-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+@media (max-width:1000px){.article-grid{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:680px){.article-grid{grid-template-columns:1fr;}}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;}
+.article-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);}
+.article-card .card-body{padding:1.15rem 1.25rem 1.3rem;}
+.article-card h3{font-size:1.05rem;margin-bottom:.45rem;}
+.article-card p{font-size:.9rem;color:var(--ink-2);}
+
+/* 特色块 */
+.feature-band{background:linear-gradient(135deg,#ffffff,#eef3ff);border:1px solid #d9e3fb;border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);}
+.feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;list-style:none;margin:0;padding:0;}
+@media (max-width:900px){.feature-list{grid-template-columns:1fr;}}
+.feature-list li{display:flex;gap:.85rem;align-items:flex-start;}
+.feature-icon{
+  flex:0 0 44px;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),#4f83f0);font-size:1rem;
+}
+.feature-list strong{display:block;margin-bottom:.2rem;}
+.feature-list span{font-size:.9rem;color:var(--ink-2);}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line);}
+.timeline li{position:relative;padding-left:2.2rem;margin-bottom:1.5rem;}
+.timeline li::before{content:"";position:absolute;left:3px;top:.55rem;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand);}
+.timeline time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em;display:block;margin-bottom:.15rem;}
+.timeline strong{display:block;margin-bottom:.15rem;}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem;}
+caption{text-align:left;padding:1rem 1.2rem .4rem;font-weight:700;color:var(--ink);}
+th,td{padding:.75rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;}
+tbody tr:hover{background:#f8faff;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  cursor:pointer;text-align:left;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-weight:800;}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.93rem;}
+.faq-a p{margin:.2rem 0 1rem;}
+
+/* 互动条 */
+.interact-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.18s;font-family:inherit;font-weight:500;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b45309;}
+
+/* 作者弹窗 */
+.modal{position:fixed;inset:0;background:rgba(13,22,46,.55);display:none;place-items:center;z-index:300;padding:1.2rem;}
+.modal.open{display:grid;}
+.modal-card{background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.8rem;box-shadow:0 30px 70px rgba(8,20,58,.4);position:relative;}
+.modal-card h3{margin-bottom:.4rem;}
+.modal-card p{color:var(--ink-2);font-size:.93rem;}
+.modal-close{position:absolute;top:.8rem;right:.9rem;background:none;border:0;font-size:1.3rem;color:var(--muted);cursor:pointer;line-height:1;}
+.modal-close:hover{color:var(--ink);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:400;
+  box-shadow:0 14px 30px rgba(8,20,58,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(120deg,#132a6b,#1d4ed8 60%,#2f6ae0);color:#fff;border-radius:22px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem;}
+.cta-band p{color:#d7e2ff;margin:0;}
+.cta-band .btn-primary{white-space:nowrap;}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr;}}
+
+/* 页脚 */
+.site-footer{background:#101a33;color:#b9c4dc;margin-top:2rem;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;}
+@media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem;}
+.site-footer a{color:#b9c4dc;}
+.site-footer a:hover{color:#fff;}
+.site-footer .foot-logo{color:#fff;font-weight:800;font-size:1.15rem;display:inline-flex;align-items:center;gap:.5rem;margin-bottom:.7rem;}
+.site-footer .foot-logo .mark{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#4f83f0,#1d4ed8);display:grid;place-items:center;font-size:.8rem;font-weight:800;color:#fff;}
+.foot-bottom{border-top:1px solid #22304f;margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#8494b5;}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 12px 26px rgba(29,78,216,.4);
+  opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-dark);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>91主题之家 · 网页模板与网站主题资源 · 2026 冬季更新专题</span>
+    <span>资源更新：2026/12/03 · <a href="#subscribe">订阅每周上新</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-row">
+    <a class="logo" href="#top" aria-label="91主题之家 首页">
+      <span class="mark" aria-hidden="true">91</span>
+      <span>91主题之家</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#themes">主题精选</a></li>
+        <li><a href="#catalog">资源分类</a></li>
+        <li><a href="#guides">安装教程</a></li>
+        <li><a href="#insights">设计解析</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#subscribe">获取主题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <h1>91主题之家，让网站主题与网页模板选择更省心</h1>
+        <p class="lead">91主题之家围绕网站主题资源与网页模板下载，整理企业官网、个人博客、电商展示、移动端页面等常用方案，并提供安装说明、配色解析与性能优化建议，帮助站长把想法更快变成可上线的网站。</p>
+        <ul class="hero-tags">
+          <li>网页模板下载</li>
+          <li>网站主题资源</li>
+          <li>响应式布局</li>
+          <li>SEO 友好结构</li>
+          <li>建站教程</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#themes">浏览精选主题</a>
+          <a class="btn btn-ghost" href="#guides">查看安装教程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1200+</b><span>主题与模板条目</span></div>
+          <div><b>36</b><span>细分行业分类</span></div>
+          <div><b>每周</b><span>持续上新与维护</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1000&q=70" alt="91主题之家网页模板与网站主题资源展示桌面场景" width="1000" height="680" loading="eager">
+        <figcaption class="hero-badge"><b>新版</b><span>2026 冬季主题合集已整理上线</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="themes">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">主题精选</span>
+        <h2>91主题之家本周值得关注的网站主题</h2>
+        <p>围绕不同建站目标挑选主题，比只看外观更重要。下面这些条目覆盖品牌官网、内容博客与轻量电商三类常见需求，均以清晰的信息层级与可维护的代码结构为优先。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="主题分类筛选">
+        <button class="filter-btn active" data-filter="all">全部主题</button>
+        <button class="filter-btn" data-filter="business">企业官网</button>
+        <button class="filter-btn" data-filter="blog">个人博客</button>
+        <button class="filter-btn" data-filter="shop">电商展示</button>
+        <button class="filter-btn" data-filter="mobile">移动端</button>
+        <div class="search-box">
+          <label for="themeSearch" class="search-hint">搜索</label>
+          <input type="search" id="themeSearch" placeholder="输入主题名称，如 博客" aria-label="搜索主题">
+        </div>
+      </div>
+      <p class="search-hint" id="searchInfo" role="status" aria-live="polite">当前显示全部主题。</p>
+      <div class="grid cols-3" id="themeGrid" style="margin-top:1.2rem;">
+        <article class="card card-hover" data-cat="business" data-name="澄蓝企业官网主题">
+          <img class="thumb" src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=65" alt="澄蓝企业官网主题的办公空间视觉预览" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">企业官网</span><span>响应式</span></div>
+            <h3>澄蓝企业官网主题</h3>
+            <p>面向制造、咨询与服务类企业的品牌官网主题，首屏突出业务主张，服务、案例、团队模块齐全，适合需要快速建立可信形象的中小企业。</p>
+          </div>
+        </article>
+        <article class="card card-hover" data-cat="blog" data-name="长文阅读博客主题">
+          <img class="thumb" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=65" alt="长文阅读博客主题的阅读与写作氛围预览" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">个人博客</span><span>阅读体验</span></div>
+            <h3>长文阅读博客主题</h3>
+            <p>以正文可读性为核心，控制行宽与字号节奏，支持目录锚点、代码块与图注样式，适合写作者、技术记录者长期更新内容。</p>
+          </div>
+        </article>
+        <article class="card card-hover" data-cat="shop" data-name="轻量商品陈列主题">
+          <img class="thumb" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=65" alt="轻量商品陈列主题的零售店铺展示预览" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip accent">电商展示</span><span>卡片布局</span></div>
+            <h3>轻量商品陈列主题</h3>
+            <p>适合独立品牌与小店的展示型主题，商品卡片、分类标签与详情页结构清晰，便于后续接入订单系统而不破坏视觉节奏。</p>
+          </div>
+        </article>
+        <article class="card card-hover" data-cat="mobile" data-name="移动优先服务页主题">
+          <img class="thumb" src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=65" alt="移动优先服务页主题的手机端界面预览" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">移动端</span><span>单页结构</span></div>
+            <h3>移动优先服务页主题</h3>
+            <p>以手机屏幕为第一设计对象，折叠导航、粘性操作条与紧凑段落组合，适合本地服务、预约类业务的快速落地页。</p>
+          </div>
+        </article>
+        <article class="card card-hover" data-cat="business" data-name="深色科技品牌主题">
+          <img class="thumb" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=65" alt="深色科技品牌主题的电路与科技感视觉预览" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">企业官网</span><span>深色配色</span></div>
+            <h3>深色科技品牌主题</h3>
+            <p>深蓝底色搭配高对比强调色，适合软件、数据服务与硬件团队展示产品能力，模块间距留有呼吸感，长时间浏览不压抑。</p>
+          </div>
+        </article>
+        <article class="card card-hover" data-cat="blog" data-name="图文杂志式主题">
+          <img class="thumb" src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=65" alt="图文杂志式主题的报纸与编辑排版预览" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">个人博客</span><span>栏目化</span></div>
+            <h3>图文杂志式主题</h3>
+            <p>把内容按栏目组织成杂志式首页，配图比例统一，适合知识整理、生活记录与小型内容团队协作更新。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="catalog">
+    <div class="container">
+      <div class="feature-band">
+        <div class="section-head">
+          <span class="kicker">资源分类</span>
+          <h2>按建站阶段选择网站主题资源</h2>
+          <p>91主题之家把网页模板下载与网站主题资源按使用场景拆分，减少挑选成本。先判断站点阶段，再决定视觉复杂度与功能密度。</p>
+        </div>
+        <ul class="feature-list">
+          <li>
+            <span class="feature-icon" aria-hidden="true">01</span>
+            <div><strong>起步验证阶段</strong><span>选择结构简单、首屏信息明确的单页主题，先把业务讲清楚，再逐步补充栏目。</span></div>
+          </li>
+          <li>
+            <span class="feature-icon" aria-hidden="true">02</span>
+            <div><strong>内容积累阶段</strong><span>关注正文排版、目录锚点与图片加载策略，让长期更新的内容保持稳定阅读体验。</span></div>
+          </li>
+          <li>
+            <span class="feature-icon" aria-hidden="true">03</span>
+            <div><strong>品牌升级阶段</strong><span>重视配色体系、组件规范与响应式断点，主题需与服务页、案例页保持一致风格。</span></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guides">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">安装教程</span>
+        <h2>网页模板下载后如何正确安装与调整</h2>
+        <p>拿到一份主题只是开始。以下流程按实际建站顺序整理，帮助你在不破坏结构的前提下完成替换与上线检查。</p>
+      </div>
+      <div class="grid cols-2">
+        <div class="card"><div class="card-body">
+          <h3>第一步：确认运行环境与目录结构</h3>
+          <p>解压后先查看主题包内的样式、脚本与资源目录，核对所需的运行环境版本。建议在本地或测试域名中先行安装，避免直接覆盖线上站点。记录模板文件之间的引用关系，后续修改才能有的放矢。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>第二步：替换品牌色与字体变量</h3>
+          <p>大多数现代主题把主色、辅助色与圆角半径集中在变量区。先改这一层，再处理局部样式，能显著减少重复劳动。字体方面优先使用系统中文字体栈，减少外部字体请求带来的首屏延迟。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>第三步：导入演示内容并逐页检查</h3>
+          <p>用演示数据填充栏目，检查长标题、无图状态与空列表下的排版表现。很多问题只有在极端内容长度下才会暴露，提前测试可以减少上线后的返工。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>第四步：性能与可访问性复核</h3>
+          <p>压缩图片、开启懒加载、合并必要的样式文件，并为交互元素补充焦点样式与替代文本。完成后再做一次移动端真机浏览，确认导航折叠与按钮点按区域足够友好。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insights">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">设计解析</span>
+        <h2>网站主题视觉与结构的取舍逻辑</h2>
+        <p>好看的主题很多，能长期维护的主题不多。91主题之家在整理资源时，会重点观察配色体系、网格系统与组件复用方式。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article-card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=800&q=65" alt="配色方案与设计稿的色彩规划示意" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">配色</span><span>2026/11/26</span></div>
+            <h3>主色只用一个，强调色留给行动按钮</h3>
+            <p>品牌色承担识别，强调色承担引导。把两者混用，会让用户难以判断哪里可以点击。成熟主题通常让大面积背景保持中性，只在关键动作处使用高饱和色。</p>
+          </div>
+        </article>
+        <article class="article-card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=65" alt="数据分析与网页信息层级规划示意" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">信息层级</span><span>2026/11/19</span></div>
+            <h3>标题层级稳定，页面才不会显得零散</h3>
+            <p>H1 只出现一次并承载主题，H2 划分板块，H3 组织卡片内信息。层级稳定后，即使更换配色或配图，页面也不会失去秩序感，这对 SEO 与阅读都更友好。</p>
+          </div>
+        </article>
+        <article class="article-card">
+          <img class="thumb" src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=65" alt="团队协作讨论网页模板结构的工作场景" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <div class="meta"><span class="chip">协作</span><span>2026/11/12</span></div>
+            <h3>把主题当作规范，而不是一次性皮肤</h3>
+            <p>当团队多人维护时，主题里沉淀的间距、圆角与按钮状态就是协作语言。先读规范再扩展组件，比各自新增样式更能保证整站一致。</p>
+          </div>
+        </article>
+      </div>
+      <div class="interact-row">
+        <button class="icon-btn" id="likeBtn" data-count="268" aria-pressed="false">
+          <span aria-hidden="true">♥</span> 有用 <span id="likeCount">268</span>
+        </button>
+        <button class="icon-btn" id="favBtn" aria-pressed="false">
+          <span aria-hidden="true">★</span> <span id="favText">收藏本页</span>
+        </button>
+        <button class="icon-btn" id="copyBtn">
+          <span aria-hidden="true">⧉</span> 复制链接
+        </button>
+        <button class="icon-btn" id="authorBtn">
+          <span aria-hidden="true">◉</span> 作者信息
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">行业资讯</span>
+        <h2>近期主题资源与建站动态</h2>
+        <p>围绕网页模板下载与网站主题资源的更新节奏，整理近期值得留意的变化，方便安排升级计划。</p>
+      </div>
+      <div class="grid cols-2">
+        <div>
+          <ol class="timeline">
+            <li>
+              <time datetime="2026-12-03">2026年12月3日</time>
+              <strong>冬季主题合集完成整理</strong>
+              <p>本次合集重点补充移动端单页与深色品牌主题，统一了按钮状态与卡片间距规范，便于批量复用。</p>
+            </li>
+            <li>
+              <time datetime="2026-11-21">2026年11月21日</time>
+              <strong>响应式断点规范更新</strong>
+              <p>针对平板尺寸重新校准栅格，减少二列到三列切换时的内容跳动，长文页面阅读体验更平稳。</p>
+            </li>
+            <li>
+              <time datetime="2026-11-08">2026年11月8日</time>
+              <strong>图片加载策略调整建议</strong>
+              <p>首屏主图保持即时加载，其余图片统一使用懒加载与固定宽高比，降低布局位移带来的阅读干扰。</p>
+            </li>
+          </ol>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>主题类型与适用场景对照</caption>
+            <thead>
+              <tr><th scope="col">主题类型</th><th scope="col">核心模块</th><th scope="col">推荐场景</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>企业官网</td><td>业务主张、案例、团队</td><td>品牌形象与信任建立</td></tr>
+              <tr><td>个人博客</td><td>正文排版、目录、归档</td><td>长期内容更新</td></tr>
+              <tr><td>电商展示</td><td>商品卡片、分类、详情</td><td>独立品牌与小店</td></tr>
+              <tr><td>移动端单页</td><td>折叠导航、行动按钮</td><td>本地服务与预约</td></tr>
+              <tr><td>活动专题</td><td>首屏视觉、信息条</td><td>短期推广与报名</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于91主题之家与主题使用的疑问</h2>
+        <p>以下是访客在挑选与使用网页模板时最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91主题之家的主题适合哪些建站方式？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>页面以语义化结构与相对单位编写，既适用于常见内容管理系统的主题改造，也可以作为纯静态站点的基础模板使用。挑选时优先看栏目结构是否贴合你的业务，再考虑视觉细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下载模板后可以修改配色和布局吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>可以。建议先在变量层统一调整主色、辅助色与间距，再处理个别模块。直接改动局部样式容易造成同类组件不一致，后期维护成本会上升。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端打开会出现排版错乱吗？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>页面已按移动优先思路设置视口与断点，图片使用弹性规则，导航在窄屏下折叠。若你替换了长标题或大图，建议再检查一次小屏下的换行与按钮点按区域。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一个网站主题是否利于搜索收录？<span class="arrow" aria-hidden="true">⌄</span></button>
+          <div class="faq-a"><p>重点看标题层级是否唯一且清晰、正文是否可读、图片是否有替代文本、链接结构是否规则。结构清楚了，内容价值才更容易被理解和分发。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="subscribe">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把下一次网站改版，交给更清晰的主题方案</h2>
+          <p>91主题之家持续整理网页模板下载与网站主题资源，按行业与阶段归类，并附上安装与优化说明。订阅每周上新，第一时间看到新整理的条目。</p>
+        </div>
+        <a class="btn btn-primary" href="#themes">回到主题精选</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="foot-logo" href="#top"><span class="mark" aria-hidden="true">91</span>91主题之家</a>
+        <p style="font-size:.9rem;">专注网页模板下载与网站主题资源整理，提供结构清晰、适配多端的主题方案与实用建站说明。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#themes">主题精选</a></li>
+          <li><a href="#catalog">资源分类</a></li>
+          <li><a href="#guides">安装教程</a></li>
+          <li><a href="#insights">设计解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#themes">网页模板下载</a></li>
+          <li><a href="#themes">网站主题资源</a></li>
+          <li><a href="#guides">主题安装教程</a></li>
+          <li><a href="#insights">响应式主题设计</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li>更新日期：2026/12/03</li>
+          <li>资源分类：企业 / 博客 / 电商 / 移动端</li>
+          <li>建议：先在测试环境完成替换</li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91主题之家 · 网页模板与网站主题资源整理</span>
+      <span>内容仅供建站参考，请结合实际业务调整</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="authorTitle">内容整理者</h3>
+    <p>91主题之家编辑组长期关注网页模板下载与网站主题资源的可用性，偏好结构清楚、维护成本低的方案。每篇解析都会先在实际页面中验证排版与响应式表现，再整理成可执行建议。</p>
+    <p>如你在主题安装或适配中遇到具体问题，可先查看安装教程与常见问题板块。</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91主题之家",
+  "alternateName": "91主题之家 网页模板与网站主题资源",
+  "url": "https://www.example.com/",
+  "description": "91主题之家专注网页模板下载与网站主题资源整理，提供企业官网、个人博客、电商展示与移动端主题方案及安装说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91主题之家",
+    "foundingDate": "2021"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 主题筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#themeGrid .card');
+  var searchInput = document.getElementById('themeSearch');
+  var searchInfo = document.getElementById('searchInfo');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.getAttribute('data-cat') === activeFilter;
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var qOk = q === '' || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(q === '' && activeFilter === 'all'){
+      searchInfo.textContent = '当前显示全部主题。';
+    } else {
+      searchInfo.textContent = '筛选到 ' + visible + ' 个主题' + (q ? '，关键词：' + searchInput.value.trim() : '') + '。';
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? base + 1 : base;
+    showToast(liked ? '已标记为有用' : '已取消标记');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favText.textContent = faved ? '已收藏' : '收藏本页';
+    showToast(faved ? '已收藏本页' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 作者弹窗 */
+  var authorBtn = document.getElementById('authorBtn');
+  var authorModal = document.getElementById('authorModal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    authorModal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    authorModal.classList.remove('open');
+    authorBtn.focus();
+  }
+  authorBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && authorModal.classList.contains('open')) closeModal();
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
